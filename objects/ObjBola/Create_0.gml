@@ -27,8 +27,6 @@ obj A instancia ("Ser") ou o objeto("tipo")para checar
 
 */
 //"Jeito certo"
-x = objPlayer.x
-y = objPlayer.y - 10
 
 
 if place_meeting(x, y + 10, objPlayer){
@@ -43,4 +41,11 @@ Seja criado uma bolinha no centro do player
 
 
 //Variavel para validar se ele está no re/inicio do jogo
-isStart = false
+//se a variável não existir, inicia ela como false
+
+if ! variable_global_exists("isStart"){
+	global.isStart = false
+}
+else{
+	globalisStart = false
+}

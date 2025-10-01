@@ -33,6 +33,8 @@ Esta função pega um caracter unico, insere uma string e retorna um valor unico
 texto: se refere ao texto que queria achar um código no tipo unicode 
 E assim como no teclado, as letras tem que ser colocadas em caixa alta 
 
+
+
 E como queremos que ele ande com as duas posições(setas e letras) teremos que colocar um codição de 1 ou outro 
 Sabendo disso, qual operador teremos que utilizar? or 
 Exp
@@ -66,3 +68,14 @@ E caso as sejam apertadas, resutara em 0, não movendo o player
 movimentacao = (- teclaEsq + teclaDir) * velocidade 
 //Por fim, iremos somar o valor da movimentacao ao valor de x 
 x += movimentacao 
+/*
+Para evitar que o player saia pelas laterais, iremos usar denovo a função place_meeting()
+*/
+//Se somando o player sai, então eu subtraio o valor anterior
+if place_meeting(x + movimentacao, y, objColisao){
+	x -= movimentacao
+}
+
+
+
+
