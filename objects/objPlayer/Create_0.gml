@@ -9,7 +9,8 @@ Ela vai se chamar velocidade e vai receber o valor de 3
 poi quero que o player pixes por clique 
 */
 
-velocidade = 3
+velocidade = 4.5
+
 
 /*
 Mas agora eu quero criar uma variavel que armazene a quantidade de pontos e vida
